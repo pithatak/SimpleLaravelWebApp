@@ -1,0 +1,120 @@
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.div1 {
+    grid-column: span 3 / span 3;
+    grid-row: span 5 / span 5;
+    grid-column-start: 3;
+    grid-row-start: 1;
+}
+
+.div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 1;
+    grid-row-start: 1;
+}
+
+.div3 {
+    grid-row: span 3 / span 3;
+    grid-row-start: 3;
+}
+
+.div4 {
+    grid-row: span 3 / span 3;
+    grid-row-start: 3;
+}
+.div-edit {
+    max-width: 400px;
+    grid-row: span 5 / span 5;
+    grid-column-start: 3;
+}
+
+h1{
+    text-align: center;
+}
+
+input, select{
+    width: 90%;
+    text-align: center;
+}
+
+.red {
+    background-color: #f44336;
+}
+.blue {
+    background-color: #008CBA;
+}
+.green {
+    background-color: #04AA6D;
+}
+button {
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+}
+input[type=button], input[type=submit], input[type=reset] {
+    background-color: #04AA6D;
+    border: none;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+input[type=text], select {
+    width: 90%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #aaa;
+}
+
+.task-header, .task-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+}
+
+.task-header {
+    font-weight: bold;
+    border-bottom: 2px solid #000;
+}
+
+.buttons.button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #aaa;
+}
+
+div.parent div{
+    border: 5px solid #e7e7e7;
+    border-radius: 10px;
+    background: #e7e7e7;
+}
+form {
+    text-align: center;
+}
